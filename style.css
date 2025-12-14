@@ -1,0 +1,390 @@
+/* --- GENERAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #050505;
+    color: #553199;
+    scroll-behavior: smooth;
+    line-height: 1.7;
+}
+
+.section-title {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    text-align: center;   /* <-- Centramos todos los títulos desde aquí */
+    width: 100%;
+    position: relative;
+}
+.section-title::after {
+    content: "";
+    display: block;
+    width: 80px;              /* largo de la línea */
+    height: 4px;              /* grosor */
+    background-color: #342066; /* color como el del ejemplo */
+    margin: 6px auto 0;      /* separación + centrado */
+    border-radius: 4px;       /* bordes redondeados */
+}
+
+
+/* --- NAVBAR --- */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(20, 20, 20, 0.35);
+    backdrop-filter: blur(12px);
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+    transition: transform 0.2s ease;
+    text-shadow: 0 0 5px c#553199,
+    0 0 25px #553199;
+}
+.navbar .logo:hover{
+    transform: scale(1.2);
+    text-shadow: 0 0 5px #553199,
+    0 0 25px #553199, 0 0 50px #553199,
+    0 0 100px #553199, 0 0 200px #553199;
+}
+
+.navbar nav a {
+    margin-left: 25px;
+    color: #553199;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.navbar nav a:hover {
+    color: #342066;
+}
+.cv-btn {
+    background-color: #d3fc72; /* tu violeta (#553199) */
+    color: #342066;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    /*transition: 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);*/
+    transition: transform 0.2s ease;
+    box-shadow: 0 0 5px c#d3fc72,
+    0 0 25px #d3fc72;
+}
+
+/* Hover */
+.cv-btn:hover {
+    transform: scale(1.2);
+    /*background-color: #d4f880; 
+    transform: translateY(-2px);*/
+    box-shadow: 0 0 5px #d3fc72,
+    0 0 25px #d3fc72, 0 0 50px #d3fc72,
+    0 0 100px #d3fc72, 0 0 200px #d3fc72;
+}
+
+/* --- HERO --- */
+.about {
+    /*height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;*/
+    min-height: 100vh;          /* puede crecer si hay más texto */
+    padding-top: 140px;         /* espacio para el navbar */
+    padding-bottom: 0;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start; /* empieza desde arriba */
+    text-align: center;
+}
+
+.about h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+}
+
+.about h1 span {
+    color: #d3fc72;
+    animation: glow 1.5s infinite alternate;
+}
+@keyframes glow {
+        from { text-shadow: 0 0 4px #d3fc72; }
+        to { text-shadow: 0 0 12px #d3fc72; } /*#d4f880*/
+    }
+
+/* Contenedor circular */
+.about .profile-pic {
+    width: 10rem;
+    height: 10rem;
+    overflow: hidden;            /* Evita que la imagen se salga al hacer zoom */
+    border-radius: 50%;          /* Forma circular */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+     margin: 2rem auto;         /* Espaciado */
+}
+
+/* Imagen interna */
+.about .profile {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;           
+    transition: transform 0.4s ease;
+}
+
+/* Efecto zoom */
+.about .profile:hover {
+    transform: scale(1.2);
+}
+.about .about-text {
+  max-width: 700px;      /* bloque centrado y limitado */
+  margin: 0 auto;        /* centra el bloque horizontalmente */
+  text-align: justify;    /* justifica los párrafos */
+}
+
+.about .about-text h2 {
+  text-align: center;    /* mantiene el título centrado */
+  margin-bottom: 1rem;  /* espacio debajo del h2 */
+  text-shadow:
+    0 0 6px rgba(/*52, 32, 102, 0.5*/85, 49, 153, 0.8),
+    0 0 12px rgba(/*52, 32, 102, 0.3*/85, 49, 153, 0.6);
+}
+
+.about .about-text p {
+  margin-bottom: 0.7rem; /* espacio entre párrafos */
+  line-height: 1;       /* mejora legibilidad */
+  color:#342066
+}
+
+
+
+
+/* --- SECTIONS --- */
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+    text-align: center;
+}
+.section-left {
+    display: block;
+    text-align: left;
+    align-items: start;
+}
+
+/* --- PROJECTS --- */
+.projects-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+}
+
+.project-card {
+    background: #141414;
+    border-radius: 14px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    transition: transform .3s, box-shadow .3s;
+    box-shadow: 0 0 0 rgba(0,0,0,0);
+}
+
+/*.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}*/
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow:
+        0 0 25px rgba(85, 49, 153,/*128, 0, 255,*/ 0.6),   /* glow principal */
+        0 0 60px rgba(85, 49, 153,/*128, 0, 255,*/ 0.3);   /* glow extendido */
+}
+
+
+.project-img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    /*height: 240px;*/
+    background-size: cover;
+    background-position: center;
+   /* border-bottom: 1px solid #1e1e1e;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: #000;*/
+
+}
+
+.project-card h3 {
+    margin: 20px;
+    font-size: 1.3rem;
+}
+
+.project-card p {
+    margin: 0 20px;
+    color: #ffffff;
+}
+
+.project-link {
+    display: inline-block;
+    margin: 15px 20px 0;
+    text-decoration: none;
+    font-weight: 500;
+    color: #d3fc72;
+    animation: glow 1.5s infinite alternate;
+}
+/*.project-link:hover {
+    text-shadow:
+        0 0 5px #d3fc72,
+        0 0 25px #d3fc72,
+        0 0 50px #d3fc72;
+}*/
+
+@keyframes glow {
+        from { text-shadow: 0 0 4px #d3fc72; }
+        to { text-shadow: 0 0 12px #d3fc72; } /*#d4f880*/
+    }
+
+
+/* --- SKILLS --- */
+.skills-grid {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 30px;
+}
+
+.skills-grid i {
+    font-size: 3rem;
+    color: #d3fc72; /* Verde cítrico */
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.skills-grid i:hover{
+    transform: scale(1.2);
+    opacity: 0.8;
+}
+.skill-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.skill-item span {
+    margin-top: 8px;
+    font-size: 1rem;
+    color: #d3fc72;
+    opacity: 0;
+    transform: translateY(5px);
+    transition: 0.3s ease;
+}
+
+.skill-item:hover span {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* --- CONTACT --- */
+.contact p {
+    color: #ffffff;
+    max-width: 580px;
+}
+.contact .social-links{
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 30px;
+}
+.contact .social-links a {
+    font-size: 3rem;
+    color: #d3fc72; /* Verde cítrico*/ 
+    transition: transform 0.2s ease/*, opacity 0.2s ease*/;
+    text-shadow: 0 0 5px c#d3fc72,
+    0 0 25px #d3fc72;
+}
+
+.contact .social-links a:hover {
+    transform: scale(1.2);
+    /*opacity: 0.8;*/
+    text-shadow: 0 0 5px #d3fc72,
+    0 0 25px #d3fc72, 0 0 50px #d3fc72,
+    0 0 100px #d3fc72, 0 0 200px #d3fc72;
+}
+
+
+/*.section-divider {
+    display: flex;
+    justify-content: center;
+    
+}*/
+.section-divider {
+    width: 100%;
+    height: 300px;                 /* espacio propio*/ 
+    display: flex;
+    align-items: center;           /* centro vertical */
+    justify-content: center;       /* centro horizontal */
+    pointer-events: none;          /* decorativo */
+}
+
+.section-divider img {
+    width: 90px;      /* ajustá tamaño según tu GIF*/
+    opacity: 0.9;
+    animation: float 3s ease-in-out infinite; /* animación opcional */
+}
+
+/* Animación suave tipo "flotar"*/
+@keyframes float {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-8px); }
+    100% { transform: translateY(0); }
+}
+
+/* --- FOOTER --- */
+.footer {
+    text-align: center;
+    padding: 40px;
+    margin-top: 20px;
+    color: #888;
+    font-size: 0.9rem;
+}
+
+/* --- ANIMATIONS --- */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1.2s ease forwards;
+}
+
+.fade-up {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

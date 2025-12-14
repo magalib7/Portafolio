@@ -1,0 +1,220 @@
+<!--
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+</head>
+<body>
+   <div class="Contenedor"> 
+     <header>
+        <nav>
+           <div class="retro-header">★ Hola!! Bienvenido a mi Web Retro ★</div>
+            <div class="menu">
+                <a href="#sobre-mi">Sobre mí</a>
+                <a href="#proyectos">Projectos</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#contacto">Contacto</a>
+                <a href="#cv">Curriculum</a>
+            </div>
+        </nav>
+    </header>
+    <div class="marquee">ᓚᘏᗢ🐈‍⬛🐈‍⬛🐈‍⬛</div>
+    <section class="sobre-mi">
+        <div id="sobre" class="box">
+        <img src="img/perfil.jpg" class="profile-pic" alt="perfil" width="150px"/>
+        <p>Hola, soy <strong>Tu Nombre</strong>. Bienvenido a mi sitio estilo <em>GeoCities 1998</em> pero con efectos modernos 😎.<br>
+        Amo mezclar estética retro con toques digitales nuevos.</p>
+        </div>
+    </section>
+    <section class="proyectos">
+        <div class="projects-container">
+            <h2>Mis proyectos</h2>
+            <a href="https://github.com/tuusuario/proyecto1" target="_blank" class="project-card">
+                <img src="images/proyecto1.png" alt="Proyecto 1">
+                <h3>Proyecto 1</h3>
+                <span class="tech">HTML / CSS / JS</span>
+                <p>Una breve descripción del proyecto, qué hace o por qué es interesante.</p>
+            </a>
+
+            
+            <a href="https://github.com/tuusuario/proyecto2" target="_blank" class="project-card">
+                <img src="images/proyecto2.png" alt="Proyecto 2">
+                <h3>Proyecto 2</h3>
+                <span class="tech">Python</span>
+                <p>Descripción corta del proyecto y las tecnologías que usaste.</p>
+            </a>
+
+        </div>
+    </section>
+    <section class="habilidades">
+       <div class="habilidades-box">
+        
+       </div>
+
+
+    </section>
+   </div>
+</body>
+</html>
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Magalí Brance</div>
+       <!-- <img src="img/libelula.gif" class="dragonfly" alt="libélula"> -->
+        <nav>
+            <a href="#about">Sobre mí</a>
+            <a href="#projects">Proyectos</a>
+            <a href="#skills">Habilidades</a>
+            <a href="#contact">Contacto</a>
+        </nav>
+        <!--<a href="CV Magali Brance.pdf" class="cv-btn" download>Descargar CV</a>-->
+        <a href="CV Magali Brance.pdf" class="cv-btn" target="_blank">Descargar CV</a>
+
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="about">
+        <div class="about-content fade-in">
+            <h1>Hola, soy <span>Magalí Brance</span></h1>
+            <div class="profile-pic">
+                <img src="img/perfil.jpg" class="profile" alt="perfil" />
+            </div>
+            <article class="about-text">
+                <h2>Analista de sistemas</h2>
+
+                <p>
+                    Graduada en la Tecnicatura de Análisis de sistemas. Soy una persona apasionada por el aprendizaje continuo y por desafiarme constantemente para mejorar. 
+                    Me caracterizo por ser critica, organizada y comprometida con cada proyecto en el que participo. 
+                    Disfruto de resolver problemas, identificar patrones y analizar soluciones de forma lógica y estructurada.
+                </p>
+                <p>
+                    Mi formación en sistemas me permitió desarrollar una mirada analítica, 
+                    enfocada en procesos, calidad y eficiencia.
+                </p>
+                <p>
+                    Además del ámbito tecnológico, el dibujo es una de mis principales pasiones, lo que aporta una perspectiva creativa a mi forma de pensar y abordar desafíos.
+                    Me considero una persona principalmente lógica, orientada al análisis y a la mejora continua.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <div class="section-divider">
+        <img src="img/mariposa.gif" alt="divider" />
+    </div>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects section-left">
+        <h2 class="section-title">Proyectos</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card fade-up">
+                <div class="project-img" style="background-image: url('img/complejo.png');"></div>
+                <h3>Sistema gestión Cine</h3>
+                <p>Aplicación con interfaz gráfica en Java para gestionar la cartelera de un cine con base de datos MySql.</p>
+                <a href="https://github.com/magalib7/CarteleraCine" class="project-link" target="_blank">Ver proyecto →</a>
+            </div>
+
+            <div class="project-card fade-up">
+                <div class="project-img" style="background-image: url('img/Inventario.png');"></div>
+                <h3>Sistema gestión Inventario</h3>
+                <p>Aplicación de consola en Python para gestionar un inventario de albums con base de datos SQLite.</p>
+                <a href="https://github.com/magalib7/SistemaGestionInventario" class="project-link" target="_blank">Ver proyecto →</a>
+            </div>
+
+            <div class="project-card fade-up">
+                <div class="project-img" style="background-image: url('project3.jpg');"></div>
+                <h3>Proyecto</h3>
+                <p>Inexistente.</p>
+                <a href="#" class="project-link">Ver proyecto →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="section-divider">
+        <img src="img/mariposa.gif" alt="divider" />
+    </div>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills">
+        <h2 class="section-title">Habilidades</h2>
+
+        <div class="skills-grid fade-in">
+            <!--<i class="fa-brands fa-python"></i>
+            <i class="fa-brands fa-java"></i>
+            <i class="fa-solid fa-database"></i>-->
+            <div class="skill-item">
+            <i class="fa-brands fa-python"></i>
+                <span>Python</span>
+            </div>
+
+            <div class="skill-item">
+                <i class="fa-brands fa-java"></i>
+                <span>Java</span>
+            </div>
+
+            <div class="skill-item">
+                <i class="fa-solid fa-database"></i>
+                <span>SQL</span>
+            </div>
+        </div>
+
+    </section>
+
+    <div class="section-divider">
+        <img src="img/mariposa.gif" alt="divider" />
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Contacto</h2>
+        <p class="fade-in">Querés preguntarme algo? Escribime por cualquiera de mis redes.</p>
+
+        <div class="social-links">
+            <a href="https://www.instagram.com/maguibranc3" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/TU_USUARIO" target="_blank">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="https://github.com/magalib7" target="_blank">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="mailto:magalibrance5@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+        </div>
+    </section>
+
+    <div class="section-divider">
+        <img src="img/mariposa.gif" alt="divider" />
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 Magalí Brance — All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
